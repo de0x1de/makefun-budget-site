@@ -1,0 +1,76 @@
+:root {
+  --ink: #22301f;
+  --paper: #f7f4ea;
+  --card: #fffdf6;
+  --green: #2f6f4e;
+  --teal: #277da1;
+  --amber: #f8961e;
+  --line: #ddd6c2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.5;
+}
+.site-head {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+  padding: 14px 22px; background: var(--green); color: #fff;
+}
+.brand { color: #fff; font-size: 1.45rem; font-weight: bold; text-decoration: none; }
+nav { display: flex; gap: 6px; flex-wrap: wrap; }
+nav a { color: #eaf3e4; text-decoration: none; padding: 7px 13px; border-radius: 999px; font-family: Verdana, sans-serif; font-size: 0.9rem; }
+nav a.active, nav a:hover { background: #fff; color: var(--green); }
+main { max-width: 1080px; margin: 0 auto; padding: 22px 16px 40px; }
+.hero h1 { font-size: 2rem; margin: 4px 0 6px; }
+.hero p { margin: 0 0 14px; color: #4c5a45; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 16px; }
+.card, .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.card h2, .panel h2 { font-size: 1.05rem; margin: 0 0 6px; color: var(--green); }
+.card .big, .goal .big { font-size: 1.9rem; font-weight: bold; margin: 2px 0; }
+.card p { margin: 2px 0; font-size: 0.92rem; }
+.card.accent { background: #e9f4e4; border-color: var(--green); }
+.panel { margin-bottom: 16px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.chart { width: 100%; height: auto; }
+.chart-label { font-size: 12px; fill: #4c5a45; font-family: Verdana, sans-serif; }
+.donut-wrap { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.donut { width: 180px; height: 180px; flex: none; }
+.donut-total { font-size: 19px; font-weight: bold; fill: var(--ink); }
+.legend { list-style: none; margin: 0; padding: 0; font-size: 0.92rem; }
+.legend li { margin: 4px 0; }
+.dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; }
+.bar { height: 12px; background: #eee8d5; border-radius: 999px; overflow: hidden; }
+.bar span { display: block; height: 100%; border-radius: 999px; }
+.brow { margin: 12px 0; }
+.brow-head { display: flex; justify-content: space-between; gap: 10px; font-size: 0.94rem; margin-bottom: 5px; flex-wrap: wrap; }
+.txlist { list-style: none; margin: 0; padding: 0; }
+.txlist li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 0.95rem; }
+.pos { color: var(--teal); }
+.note { color: #5c6a55; font-size: 0.9rem; }
+.tips li { margin: 6px 0; }
+.table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+.table th, .table td { padding: 7px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.formgrid { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 0.88rem; font-family: Verdana, sans-serif; }
+input, select { padding: 8px 10px; border: 1px solid #b9b294; border-radius: 8px; font-size: 0.95rem; background: #fff; max-width: 230px; }
+.btn { background: var(--green); color: #fff; border: 0; padding: 10px 18px; border-radius: 999px; font-size: 0.95rem; cursor: pointer; }
+.btn:hover { background: #26593f; }
+.mini { background: #eef3e6; border: 1px solid var(--green); color: var(--green); border-radius: 999px; padding: 4px 11px; cursor: pointer; font-size: 0.83rem; }
+.mini:hover { background: var(--green); color: #fff; }
+.tools { display: flex; gap: 14px; flex-wrap: wrap; align-items: end; margin-bottom: 8px; }
+.limit-form { display: flex; gap: 8px; align-items: end; margin-top: 7px; }
+.big-row { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.of { font-size: 1rem; color: #5c6a55; }
+.site-foot { max-width: 1080px; margin: 0 auto; padding: 0 16px 28px; color: #5c6a55; font-size: 0.9rem; }
+a { color: var(--teal); }
+@media (max-width: 760px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+  .grid2 { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 1.55rem; }
+  .table { font-size: 0.84rem; }
+  .site-head { padding: 12px 14px; }
+}
